@@ -1,28 +1,28 @@
 {
- "built_at": "2026-12-05T22:44:19.003Z",
+ "built_at": "2026-12-06T06:42:52.809Z",
  "offline": false,
- "last_day": "2026-12-04",
+ "last_day": "2026-12-05",
  "conclusion": [
-  "Usage moved to NEAR Intents: it settled 86% of NEAR's DEX volume over the last 6 full months and $13.26B in the 90 days to 2026-12-04, 1.81× the 90 days before (T1, T2).",
-  "Some of that value reaches NEAR holders, through buybacks rather than protocol fees. Since the fee switch of 2026-02-23, captured Intents revenue buys NEAR on the open market. In the 90 days to 2026-12-04 that was $5.8M, 25% of Intents' fees; NEAR's gas burn added $301.4K (C1). \"Buyback\" is DefiLlama's label for revenue swept as NEAR into NEAR's revenue wallets, held, not burned; on chain those wallets account for 102% of it, 31% in the front-end fund rather than the buyback multisig.",
-  "It is small next to the token. Annualized, captured value is $24.6M, 0.66% a year of NEAR's $3.72B market cap. Over the same months NEAR's total supply grew 2.5% a year net of burns, about $91.4M a year at $2.83; the buyback is 26% of that. The bought-back NEAR is held (2.69M NEAR in buybacks.multisignature.near), not burned. If NEAR governance's HSP-029 cut (max issuance 2.5% → 1.6% over 24 months) runs its full ramp, the same buyback would cover 40% of net issuance.",
-  "NEAR's weekly price does not move with Intents volume (r = 0.00 over 97 weeks, T4; with BTC's moves taken out, r = -0.03, p = 0.80, T4m), and agent commerce is tiny next to Intents (T7). Small tickets are not an edge case: 48% of sampled swap legs and 47% of withdrawals were under $50 (P1). 2 of 3 agent-size tickets into NEAR got a 1Click quote (T9, quotes of 2026-12-05 22:43Z).",
-  "Read as an investment case: the usage half is supported by the record so far (T1 and T2 describe the past; the forward tests F1 and F2 check it on new data), value capture exists but covers about 26% of issuance, and the agent half is still an option. The case for the token is that the captured share grows faster than supply; we would call it made when the buyback reaches half of net issuance over a 90-day window."
+  "Usage moved to NEAR Intents: it settled 86% of NEAR's DEX volume over the last 6 full months and $13.62B in the 90 days to 2026-12-05, 1.84× the 90 days before (T1, T2).",
+  "Some of that value reaches NEAR holders, through buybacks rather than protocol fees. Since the fee switch of 2026-02-23, captured Intents revenue buys NEAR on the open market. In the 90 days to 2026-12-05 that was $6.0M, 26% of Intents' fees; NEAR's gas burn added $304.0K (C1). \"Buyback\" is DefiLlama's label for revenue swept as NEAR into NEAR's revenue wallets, held, not burned; on chain those wallets account for 102% of it, 31% in the front-end fund rather than the buyback multisig.",
+  "It is small next to the token. Annualized, captured value is $25.6M, 0.69% a year of NEAR's $3.69B market cap. Over the same months NEAR's total supply grew 2.5% a year net of burns, about $90.7M a year at $2.81; the buyback is 27% of that. The bought-back NEAR is held (2.70M NEAR in buybacks.multisignature.near), not burned. If NEAR governance's HSP-029 cut (max issuance 2.5% → 1.6% over 24 months) runs its full ramp, the same buyback would cover 42% of net issuance.",
+  "NEAR's weekly price does not move with Intents volume (r = 0.00 over 97 weeks, T4; with BTC's moves taken out, r = -0.03, p = 0.80, T4m), and agent commerce is tiny next to Intents (T7). Small tickets are not an edge case: 48% of sampled swap legs and 47% of withdrawals were under $50 (P1). 2 of 3 agent-size tickets into NEAR got a 1Click quote (T9, quotes of 2026-12-06 06:42Z).",
+  "Read as an investment case: the usage half is supported by the record so far (T1 and T2 describe the past; the forward tests F1 and F2 check it on new data), value capture exists but covers about 27% of issuance, and the agent half is still an option. The case for the token is that the captured share grows faster than supply; we would call it made when the buyback reaches half of net issuance over a 90-day window."
  ],
  "model": {
   "base": {
-   "window_end": "2026-12-04",
-   "captured_usd_per_year": 23411984.111111112,
-   "captured_share": 0.24592143293091911,
-   "net_issuance_near_per_year": 32282138.966062125,
-   "burn_near_per_year": 431883.7063211622,
-   "near_price_usd": 2.83,
-   "growth_90d": 1.8064898483921714
+   "window_end": "2026-12-05",
+   "captured_usd_per_year": 24401340.944444444,
+   "captured_share": 0.25624833184108486,
+   "net_issuance_near_per_year": 32284729.816862624,
+   "burn_near_per_year": 438731.7319098458,
+   "near_price_usd": 2.81,
+   "growth_90d": 1.843625550982227
   },
   "default": {
    "params": {
     "halfLife": 2,
-    "capture": 0.24592143293091911,
+    "capture": 0.25624833184108486,
     "priceQ": 0,
     "resold": 0,
     "quarters": 40,
@@ -30,16 +30,16 @@
     "rampStartQ": 0
    },
    "quartersToHalf": 2,
-   "quartersToFull": 6,
+   "quartersToFull": 5,
    "half_at": "2027-Q2",
-   "full_at": "2028-Q2",
-   "coverage_now": 0.2562651103659318,
-   "coverage_in_4q": 0.8719991551478807,
-   "coverage_in_8q": 1.2341643056077036
+   "full_at": "2028-Q1",
+   "coverage_now": 0.2689739475919459,
+   "coverage_in_4q": 0.9598538313113505,
+   "coverage_in_8q": 1.3793194050893482
   },
   "no_growth": {
    "quartersToHalf": null,
-   "coverage": 0.2562651103659318
+   "coverage": 0.2689739475919459
   },
   "measured_growth_forever": {
    "quartersToHalf": 2,
@@ -50,7 +50,7 @@
     "halfLife": 0,
     "cells": [
      {
-      "capture": 0.24592143293091911,
+      "capture": 0.25624833184108486,
       "quartersToHalf": null,
       "quartersToFull": null
      },
@@ -70,8 +70,8 @@
     "halfLife": 1,
     "cells": [
      {
-      "capture": 0.24592143293091911,
-      "quartersToHalf": 5,
+      "capture": 0.25624833184108486,
+      "quartersToHalf": 3,
       "quartersToFull": null
      },
      {
@@ -90,9 +90,9 @@
     "halfLife": 2,
     "cells": [
      {
-      "capture": 0.24592143293091911,
+      "capture": 0.25624833184108486,
       "quartersToHalf": 2,
-      "quartersToFull": 6
+      "quartersToFull": 5
      },
      {
       "capture": 0.5,
@@ -110,9 +110,9 @@
     "halfLife": 4,
     "cells": [
      {
-      "capture": 0.24592143293091911,
+      "capture": 0.25624833184108486,
       "quartersToHalf": 2,
-      "quartersToFull": 4
+      "quartersToFull": 3
      },
      {
       "capture": 0.5,
@@ -130,7 +130,7 @@
     "halfLife": null,
     "cells": [
      {
-      "capture": 0.24592143293091911,
+      "capture": 0.25624833184108486,
       "quartersToHalf": 2,
       "quartersToFull": 3
      },
@@ -150,48 +150,48 @@
   "history": {
    "quarters": [
     {
-     "to": "2025-06-12",
-     "ratio": 5.00858709228844
+     "to": "2025-06-13",
+     "ratio": 5.1251556415577095
     },
     {
-     "to": "2025-09-10",
-     "ratio": 4.913185824542456
+     "to": "2025-09-11",
+     "ratio": 4.860445889783598
     },
     {
-     "to": "2025-12-09",
-     "ratio": 7.516318386049098
+     "to": "2025-12-10",
+     "ratio": 7.485016989165924
     },
     {
-     "to": "2026-03-09",
-     "ratio": 1.09699816274155
+     "to": "2026-03-10",
+     "ratio": 1.0909330209587336
     },
     {
-     "to": "2026-06-07",
-     "ratio": 0.8741783077263386
+     "to": "2026-06-08",
+     "ratio": 0.8764860590868998
     },
     {
-     "to": "2026-09-05",
-     "ratio": 1.1945629779544733
+     "to": "2026-09-06",
+     "ratio": 1.197858010630991
     },
     {
-     "to": "2026-12-04",
-     "ratio": 1.8064898483921714
+     "to": "2026-12-05",
+     "ratio": 1.843625550982227
     }
    ],
-   "impliedHalfLife": 1.1128352348103245,
+   "impliedHalfLife": 1.1161651092364313,
    "risingTail": [
-    0.8741783077263386,
-    1.1945629779544733,
-    1.8064898483921714
+    0.8764860590868998,
+    1.197858010630991,
+    1.843625550982227
    ]
   },
   "measured": {
-   "half_life_q": 1.11,
-   "coverage_in_4q": 0.5425804992198664,
-   "coverage_in_8q": 0.581911615645951,
+   "half_life_q": 1.12,
+   "coverage_in_4q": 0.588502667221185,
+   "coverage_in_8q": 0.6336699217859528,
    "quartersToHalf": 3
   },
-  "sentence": "Model (`node model.mjs`, every assumption is a flag): starting from today's 26%, when the buyback reaches half of net issuance depends on how fast Intents' growth fades: in 2027-Q2 (2 quarters) if the measured 1.81× per 90 days never fades, and never with no further growth (it stays at 26%). In between: halving every 2 quarters (the default flag), in 2027-Q2 (2 quarters); halving about every 1.1 quarters (the fade a two-point fit to the measured quarters implies, see below), in 2027-Q3 (3 quarters). A scenario, not a forecast. The measured quarter-on-quarter growth went 5.0× → 4.9× → 7.5× → 1.1× → 0.9× → 1.2× → 1.8×; fading from the oldest quarter to the latest four implies a half-life of about 1.1 quarters, but the last 2 quarters re-accelerated (0.9× → 1.2× → 1.8×), so one steady fade fits this series poorly: that half-life is a two-point fit, and the sensitivity grid (`node model.mjs`, and the dashboard's model section) shows how much the choice matters. The bought-back NEAR sits in a multisig (held, not burned); `--resold` models some of it returning to market. If HSP-029 (max issuance 2.5% → 1.6% over 24 months; House of Stake vote 99.97% for, succeeded until 2026-11-16; no start date set) began its ramp now: at the 2-quarter default, in 2027-Q2 (2 quarters); at the two-point-fit fade, in 2027-Q3 (3 quarters)."
+  "sentence": "Model (`node model.mjs`, every assumption is a flag): starting from today's 27%, when the buyback reaches half of net issuance depends on how fast Intents' growth fades: in 2027-Q2 (2 quarters) if the measured 1.84× per 90 days never fades, and never with no further growth (it stays at 27%). In between: halving every 2 quarters (the default flag), in 2027-Q2 (2 quarters); halving about every 1.1 quarters (the fade a two-point fit to the measured quarters implies, see below), in 2027-Q3 (3 quarters). A scenario, not a forecast. The measured quarter-on-quarter growth went 5.1× → 4.9× → 7.5× → 1.1× → 0.9× → 1.2× → 1.8×; fading from the oldest quarter to the latest four implies a half-life of about 1.1 quarters, but the last 2 quarters re-accelerated (0.9× → 1.2× → 1.8×), so one steady fade fits this series poorly: that half-life is a two-point fit, and the sensitivity grid (`node model.mjs`, and the dashboard's model section) shows how much the choice matters. The bought-back NEAR sits in a multisig (held, not burned); `--resold` models some of it returning to market. If HSP-029 (max issuance 2.5% → 1.6% over 24 months; House of Stake vote 99.97% for, succeeded until 2026-11-16; no start date set) began its ramp now: at the 2-quarter default, in 2027-Q2 (2 quarters); at the two-point-fit fade, in 2027-Q2 (2 quarters)."
  },
  "tests": [
   {
@@ -222,18 +222,18 @@
    "half": "usage",
    "question": "Is the settlement flow still growing?",
    "value": {
-    "last90": 13257437531,
-    "prior90": 7338783300,
-    "ratio": 1.8064898483921714,
-    "to": "2026-12-04",
+    "last90": 13621249077,
+    "prior90": 7388294803,
+    "ratio": 1.843625550982227,
+    "to": "2026-12-05",
     "cross_check_vs_nearblocks_txns": {
      "days": [
-      "2026-08-27",
-      "2026-12-04"
+      "2026-08-28",
+      "2026-12-05"
      ],
      "n": 100,
-     "r_log_levels": 0.40020295713272824,
-     "r_daily_log_changes": 0.5564752376479836
+     "r_log_levels": 0.4571744703710575,
+     "r_daily_log_changes": 0.5666341804804487
     }
    },
    "pass": true,
@@ -244,9 +244,9 @@
    "half": "capture",
    "question": "Does the value reach the NEAR protocol?",
    "value": {
-    "near_chain_fees_90d": 405048,
-    "intents_fees_90d": 23474237,
-    "ratio": 0.017255001728064687
+    "near_chain_fees_90d": 406985,
+    "intents_fees_90d": 23480227,
+    "ratio": 0.017333094778001934
    },
    "pass": false,
    "rule": "ratio >= 0.25 (expected FAIL)"
@@ -443,9 +443,9 @@
      "2026-10-31T12:50:44.048Z",
      "2026-11-22T04:07:00.334Z"
     ],
-    "rpc_sample_share": 0.16112988998213018,
-    "rpc_sample_txs": 92894,
-    "rpc_samples": 854
+    "rpc_sample_share": 0.16120311999145207,
+    "rpc_sample_txs": 93590,
+    "rpc_samples": 862
    },
    "pass": null,
    "rule": "reported, no threshold (daily stats and RPC sample; the hourly counter reads an estimated count, kept for the record)"
@@ -474,7 +474,7 @@
    "value": {
     "agent_market_all_time_usd_at_assumed_price": 3310,
     "price_assumption_usd": 5,
-    "intents_volume_30d": 4704274492
+    "intents_volume_30d": 5078076224
    },
    "pass": null,
    "rule": "order of magnitude, no threshold"
@@ -484,17 +484,17 @@
    "half": "agents",
    "question": "What share of a live agent's money flow is cross-chain?",
    "value": {
-    "sent_txs": 1199,
+    "sent_txs": 1201,
     "chains_with_sent_txs": [
      "robinhood:927",
      "bsc:4",
      "hyperevm:1",
      "elysium:11",
-     "near:256"
+     "near:258"
     ],
-    "nonces_read_at": "2026-12-05T22:43:55.398Z",
+    "nonces_read_at": "2026-12-06T06:42:29.717Z",
     "cross_chain_ops": 7,
-    "cross_chain_share": 0.005838198498748957,
+    "cross_chain_share": 0.005828476269775187,
     "evm_sent_txs": 943,
     "cross_chain_share_evm_only": 0.007423117709437964,
     "cross_chain_cost_pct": [
@@ -516,7 +516,7 @@
      2
     ],
     "near_account_txs": {
-     "sent": 256,
+     "sent": 258,
      "nearblocks_txns_only": null,
      "what": "SocialDB set calls (receiver social.near) that anchor the companion project's records on NEAR mainnet; single-chain, not bridges"
     },
@@ -530,35 +530,35 @@
    "half": "agents",
    "question": "What does a cross-chain move cost at agent ticket sizes, through NEAR Intents vs the route the agent used?",
    "value": {
-    "quoted_at": "2026-12-05T22:43:57.628Z",
+    "quoted_at": "2026-12-06T06:42:31.654Z",
     "routes": [
      {
       "route": "Robinhood Chain ETH -> BSC BNB",
       "rows": [
        {
         "usd": 0.47,
-        "intents": "2.454%",
-        "relay": "5.211%"
+        "intents": "2.489%",
+        "relay": "5.409%"
        },
        {
         "usd": 2,
-        "intents": "0.825%",
-        "relay": "1.832%"
+        "intents": "0.864%",
+        "relay": "2.003%"
        },
        {
         "usd": 30,
-        "intents": "0.4%",
-        "relay": "0.855%"
+        "intents": "0.381%",
+        "relay": "1.024%"
        },
        {
         "usd": 1000,
-        "intents": "0.374%",
-        "relay": "0.788%"
+        "intents": "0.332%",
+        "relay": "0.956%"
        },
        {
         "usd": 5000,
-        "intents": "0.371%",
-        "relay": "0.782%"
+        "intents": "0.335%",
+        "relay": "0.958%"
        }
       ]
      },
@@ -567,7 +567,7 @@
       "rows": [
        {
         "usd": 0.47,
-        "intents": "0.25%",
+        "intents": "0.35%",
         "relay": "no route"
        },
        {
@@ -577,17 +577,17 @@
        },
        {
         "usd": 30,
-        "intents": "0.405%",
+        "intents": "0.463%",
         "relay": "no route"
        },
        {
         "usd": 1000,
-        "intents": "0.389%",
+        "intents": "0.495%",
         "relay": "no route"
        },
        {
         "usd": 5000,
-        "intents": "0.385%",
+        "intents": "0.587%",
         "relay": "no route"
        }
       ]
@@ -603,30 +603,30 @@
    "question": "How much of Intents' usage reaches NEAR holders, next to NEAR's issuance?",
    "value": {
     "window": [
-     "2026-09-06",
-     "2026-12-04"
+     "2026-09-07",
+     "2026-12-05"
     ],
-    "buyback_90d": 5772818,
-    "burn_90d": 301372,
-    "intents_fees_90d": 23474237,
-    "buyback_share_of_intents_fees": 0.24592143293091911,
-    "captured_share_of_intents_fees": 0.2587598480836672,
-    "captured_usd_per_year": 24634215,
-    "market_cap_usd": 3719912213,
-    "near_price_usd": 2.83,
-    "stats_fetched_at": "2026-12-05T22:40:32.574Z",
-    "capture_yield": 0.006622257082817884,
-    "supply_span_days": 88.68333656260741,
-    "total_supply_near": 1313595005.505987,
-    "net_issuance_near_per_year": 32282138.966062125,
-    "net_issuance_rate": 0.024575412384144447,
-    "net_issuance_usd_per_year": 91358453.27395582,
-    "buyback_vs_net_issuance": 0.2562651103659318,
-    "buyback_wallet_near": 2689495.114193,
-    "supply_read_at": "2026-12-05T22:40:32.611Z",
-    "buyback_since_switch_usd": 9515120.05,
+    "buyback_90d": 6016769,
+    "burn_90d": 303987,
+    "intents_fees_90d": 23480227,
+    "buyback_share_of_intents_fees": 0.25624833184108486,
+    "captured_share_of_intents_fees": 0.26919484211119427,
+    "captured_usd_per_year": 25634177.111111112,
+    "market_cap_usd": 3694526208,
+    "near_price_usd": 2.81,
+    "stats_fetched_at": "2026-12-06T06:42:28.452Z",
+    "capture_yield": 0.0069384206980596715,
+    "supply_span_days": 88.65187894640889,
+    "total_supply_near": 1313620050.227303,
+    "net_issuance_near_per_year": 32284729.816862624,
+    "net_issuance_rate": 0.02457691614198201,
+    "net_issuance_usd_per_year": 90720090.78538397,
+    "buyback_vs_net_issuance": 0.2689739475919459,
+    "buyback_wallet_near": 2697316.576119,
+    "supply_read_at": "2026-12-06T06:42:28.491Z",
+    "buyback_since_switch_usd": 9827986.05,
     "buyback_near_implied_at_daily_prices": 3451684.470712714,
-    "buyback_wallet_vs_implied": 0.7791833630834933,
+    "buyback_wallet_vs_implied": 0.7814493471247244,
     "ledger": {
      "receipts": 3624,
      "count_listed": 3624,
@@ -931,16 +931,16 @@
      "through_day": "2026-12-04",
      "fetched_at": "2026-12-05T22:40:33.157Z"
     },
-    "buyback_vs_net_issuance_direct": 0.1771258366909927,
+    "buyback_vs_net_issuance_direct": 0.18590995647933609,
     "hsp029": {
      "from_pct": 2.5,
      "to_pct": 1.6,
      "ramp_months": 24,
      "source": "https://gov.near.org/t/42644",
-     "gross_issuance_near_per_year": 32714022.672383286,
-     "gross_issuance_rate": 0.024904192338781078,
-     "net_issuance_near_per_year_at_target": 20505090.804004144,
-     "buyback_vs_net_issuance_at_target": 0.40345034235940985,
+     "gross_issuance_near_per_year": 32723461.54877247,
+     "gross_issuance_rate": 0.02491090292288866,
+     "net_issuance_near_per_year_at_target": 20504283.659304537,
+     "buyback_vs_net_issuance_at_target": 0.42350912473064545,
      "vote": {
       "status": "Succeeded",
       "for_share": 0.9996744791167009,
@@ -948,7 +948,7 @@
       "voting_ended": "2026-11-02T16:48:08.461Z",
       "timelock_ends": "2026-11-16T16:48:08.461Z",
       "actions_attached": false,
-      "read_at": "2026-12-05T22:43:54.635Z"
+      "read_at": "2026-12-06T06:42:28.875Z"
      }
     },
     "protocol_fee": {
@@ -1009,7 +1009,7 @@
      "through_day": "2026-12-04",
      "fetched_at": "2026-12-05T22:43:54.509Z",
      "per_year_usd": 438.50282126268417,
-     "share_of_captured": 0.00001780055996355817,
+     "share_of_captured": 0.000017106178964200706,
      "reported_volume_usd": 1325411868,
      "reported_days": 7,
      "token_diff_share_of_reported": 0.0031724641036274216
